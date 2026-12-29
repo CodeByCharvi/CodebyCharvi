@@ -34,8 +34,3 @@ Exploring AI research & engineering, building software, and contributing to open
 - Software Engineering & System Design
 - Open Source Development
 
-# 🌱 Currently Exploring
-
-- Advancing my understanding of AI systems and research.
-- Exploring open-source projects and looking for opportunities to contribute.
-- Learning, experimenting and building along the way.
